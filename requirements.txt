@@ -3,5 +3,6 @@ streamlit
 seaborn
 scikit-learn
 matplotlib
+plotly
 joblib
 
